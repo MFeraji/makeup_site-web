@@ -127,3 +127,25 @@
   min-height: 360px !important;
   object-fit: cover !important;
 }
+/* ۱. تنظیمات تبلت (کمتر از 800px) */
+@media screen and (max-width: 800px) {
+  .about__container,
+  .creators,
+  .nature-note {
+    grid-template-columns: 1fr !important; /* بخش‌ها از حالت کنار هم خارج و زیر هم می‌شوند */
+    width: 100% !important;
+  }
+
+  img {
+    max-width: 100% !important; /* هیچ عکسی از صفحه بیرون نمی‌زند */
+    height: auto !important;
+  }
+}
+
+/* ۲. تنظیمات موبایل (کمتر از 468px) */
+@media screen and (max-width: 468px) {
+  .about__gallery,
+  .product-grid {
+    grid-template-columns: 1fr !important; /* در گوشی، عکس‌ها یکی‌یکی زیر هم چیده می‌شوند */
+  }
+}

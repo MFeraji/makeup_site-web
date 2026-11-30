@@ -1,0 +1,38 @@
+.creators {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 10%;
+  padding-bottom: var(--section-space);
+}
+
+.creators__content {
+  max-width: 500px;
+}
+
+.creators__content .section-title {
+  margin-bottom: 24px;
+}
+
+.creators__image {
+  width: 100%;
+  aspect-ratio: 0.78;
+  object-fit: cover;
+}
+
+.creators__contact {
+  display: block;
+  width: fit-content;
+  margin-top: 16px;
+  padding: 12px 24px;
+}
+
+@media (max-width: 1024px) {
+  .creators__content .section-title {
+    margin-bottom: 20px;
+  }
+
+  .creators__content .about__text {
+    font-size: 12px;
+  }
+}

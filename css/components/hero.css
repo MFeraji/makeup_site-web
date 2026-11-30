@@ -40,34 +40,17 @@
   object-fit: cover;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 1024px) {
   .hero {
-    grid-template-columns: 1fr;
     gap: var(--hero-gap);
-    padding-top: 0;
-    padding-bottom: 44px;
-  }
-
-  .hero__image {
-    order: 1;
+    padding-bottom: 56px;
   }
 
   .hero__content {
-    order: 2;
-    max-width: none;
-    padding: 0 12px;
-    text-align: center;
+    padding-left: 20px;
   }
 
   .hero__title {
-    max-width: 520px;
-    margin: 0 auto 10px;
-    font-size: 28px;
-    line-height: 1.25;
-  }
-
-  .hero__text {
-    margin-bottom: 24px;
-    font-size: 11px;
+    font-size: 38px;
   }
 }
